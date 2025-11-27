@@ -1,4 +1,3 @@
-import React from "react";
 import stitchgrab from "../assets/portfolio/stitchgrab/desktop.png";
 import poolkaro from "../assets/portfolio/pool/desktop.png";
 import omsolutionz from "../assets/portfolio/omsolutionz/desktop.png";
