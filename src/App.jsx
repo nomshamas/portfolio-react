@@ -1,4 +1,3 @@
-import React from "react";
 import { Routes, Route } from "react-router-dom";
 
 import Navbar from './components/Navbar'
@@ -14,9 +13,10 @@ import NoPage from "./components/NoPage";
 import Footer from "./components/Footer";
 import BackToTop from "./components/BackToTop";
 
-import "../src/sass/main.scss";
+import "./sass/main.scss";
 
 function App() {
+
   return (
     <>
       <Navbar />
@@ -33,7 +33,7 @@ function App() {
       <Footer />
       <BackToTop />
     </>
-  );
+  )
 }
 
-export default App;
+export default App

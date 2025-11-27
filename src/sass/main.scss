@@ -30,6 +30,10 @@
   font-size: inherit;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-size: 62.5%;
   box-sizing: border-box;

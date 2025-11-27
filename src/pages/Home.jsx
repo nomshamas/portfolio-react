@@ -1,4 +1,3 @@
-import React from 'react'
 import Hero from '../components/Hero'
 import Jumbotron from '../components/Jumbotron'
 import About from '../components/Me'
@@ -8,14 +7,14 @@ import Testimonial from '../components/Testimonial'
 
 function Home() {
   return (
-    <div>
+    <>
       <Hero />
       <Jumbotron />
       <About />
       <Services />
       <Portfolio />
       <Testimonial />
-    </div>
+    </>
   )
 }
 
